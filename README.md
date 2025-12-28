@@ -10,7 +10,7 @@ I'm a  **Software Engineer** that loves building products and web apps.
 
 ### Frontend
 - **Languages:** JavaScript, TypeScript
-- **Frameworks & Libraries:** React, Next.js, React Router 
+- **Frameworks & Libraries:** ReactJS, Next.js
 - **Styling:** Tailwind CSS, CSS3
 
 ### Backend
